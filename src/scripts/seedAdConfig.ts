@@ -34,10 +34,7 @@ const seedFreshConfig = async () => {
             isAgeRangeShow: true,
             isMediaInterestsShow: true,
             isDownloadGoalShow: true,
-            isPreferredSearchShow: true,
-            isDefaultQualityShow: true,
             isStreamingFavouritesShow: true,
-            isFavouriteWebsitesShow: true,
 
             showStepBannerAd: true,
             stepBannerCctCount: 2,

@@ -412,8 +412,8 @@ export const updateAdConfig = async (req: Request, res: Response, next: NextFunc
         const stepFields = [
             'isLauncherShow', 'isCountryShow', 'isLanguageShow', 'isAgeShow', 'isGenderShow',
             'isWatchCategoryShow', 'isCategoryShow', 'isProfileNameShow', 'isAgeRangeShow',
-            'isMediaInterestsShow', 'isDownloadGoalShow', 'isPreferredSearchShow',
-            'isDefaultQualityShow', 'isStreamingFavouritesShow', 'isFavouriteWebsitesShow',
+            'isMediaInterestsShow', 'isDownloadGoalShow',
+            'isStreamingFavouritesShow',
             'showStepBannerAd', 'stepBannerCctCount', 'stepBannerCctUrls', 'stepCctCount', 'stepCctUrls',
             'backCctCount', 'backCctUrls'
         ];

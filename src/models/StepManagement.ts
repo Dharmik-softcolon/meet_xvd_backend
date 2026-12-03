@@ -13,10 +13,7 @@ export interface IStepManagement extends Document {
     isAgeRangeShow: boolean;
     isMediaInterestsShow: boolean;
     isDownloadGoalShow: boolean;
-    isPreferredSearchShow: boolean;
-    isDefaultQualityShow: boolean;
     isStreamingFavouritesShow: boolean;
-    isFavouriteWebsitesShow: boolean;
 
     // Step Banner Configuration
     showStepBannerAd: boolean;
@@ -46,10 +43,7 @@ const stepManagementSchema = new Schema<IStepManagement>(
         isAgeRangeShow: { type: Boolean, default: true },
         isMediaInterestsShow: { type: Boolean, default: true },
         isDownloadGoalShow: { type: Boolean, default: true },
-        isPreferredSearchShow: { type: Boolean, default: true },
-        isDefaultQualityShow: { type: Boolean, default: true },
         isStreamingFavouritesShow: { type: Boolean, default: true },
-        isFavouriteWebsitesShow: { type: Boolean, default: true },
 
         // Step Banner Configuration
         showStepBannerAd: { type: Boolean, default: true },
